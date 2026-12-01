@@ -300,7 +300,7 @@
             
             <div class="mt-8 text-center border-t border-gray-200/50 pt-4">
                 <p class="text-xs text-gray-500 font-medium mb-1">โรงเรียนวังตะเคียนวิทยาคม | ฝ่ายบริหารงานวิชาการ</p>
-                <p class="text-[10px] text-sky-700/60 font-bold tracking-wide">V 1.03.06 [Oct 27th, 2026] | Upg-f(Sv)</p>
+                <p class="text-[10px] text-sky-700/60 font-bold tracking-wide">V 1.03.05 [Oct 26th, 2026] | Upg-f(Sv)</p>
                 <p class="text-xs text-gray-500 font-medium mb-1">Dev. by Thuntathorn 😁</p>
             </div>
         </div>
@@ -517,7 +517,7 @@
                                 <img src="https://lh3.googleusercontent.com/d/1K_uNHV6Hehk7Xk4YZv9KTaRVaPIRR50E" crossorigin="anonymous" alt="โลโก้โรงเรียน" class="w-24 sm:w-28 h-24 sm:h-28 object-contain rounded-full">
                             </div>
                             <h1 class="text-2xl sm:text-3xl font-bold mb-2 drop-shadow-sm">แบบบันทึกการจัดกิจกรรมการเรียนรู้</h1>
-                            <h2 class="text-xl sm:text-2xl font-medium mb-4 drop-shadow-sm">โรงเรียนวังตะเคียนวิทยาคม ภาคเรียนที่ <span class="sys-display-term">1</span> ปีการศึกษา <span class="sys-display-year">2569</span></h2>
+                            <h2 class="text-xl sm:text-2xl font-medium mb-4 drop-shadow-sm">โรงเรียนวังตะเคียนวิทยาคม ภาคเรียนที่ 1 ปีการศึกษา 2569</h2>
                             <div class="inline-flex items-center bg-white/20 rounded-full px-4 py-2 backdrop-blur-sm border border-white/40 shadow-sm">
                                 <span id="realtime-clock" class="text-sm sm:text-base font-medium tracking-wide">กำลังโหลดเวลา...</span>
                             </div>
@@ -2456,7 +2456,6 @@
                             </div>
                         </div>
                     </div>
-                </div>
                 <!-- 📊 Tab 6: คลังรายงานและสรุปผลนิเทศ 3 รอบ (Supervision Report Hub) -->
                     <div id="tab-sup-reports" class="sup-tab-content hidden animate-in fade-in zoom-in duration-300">
                         <div class="glass-panel p-6 rounded-3xl shadow-xl border border-rose-200 mb-6 no-print">
@@ -3249,58 +3248,6 @@
                         <div class="bg-rose-900 text-white rounded-3xl p-8 shadow-2xl border-4 border-rose-500/50">
                             <h3 class="text-xl font-black mb-6 flex items-center gap-2">🛑 MASTER SYSTEM SWITCH (แผงสับคัตเอาท์ระบบ)</h3>
                             <div id="masterSwitchGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4"></div>
-                        </div>
-                    </div>
-                    <!-- 📊 Tab 6: คลังรายงานและสรุปผลนิเทศ 3 รอบ (Supervision Report Hub) -->
-                    <div id="tab-sup-reports" class="sup-tab-content hidden animate-in fade-in zoom-in duration-300">
-                        <div class="glass-panel p-6 rounded-3xl shadow-xl border border-rose-200 mb-6 no-print">
-                            <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-gray-200 pb-4 mb-5">
-                                <div>
-                                    <h3 class="text-xl font-black text-rose-900 flex items-center gap-2">📊 ศูนย์รายงานผลการนิเทศ 3 รอบ (360° Supervision Report Hub)</h3>
-                                    <p class="text-xs text-gray-500 mt-1" id="supRepRoleHint">เลือกเงื่อนไขด้านล่างเพื่อดูผลสรุปและดาวน์โหลดเป็นไฟล์รูปภาพ (JPG)</p>
-                                </div>
-                                <button onclick="downloadSupReportJPG()" id="btnDownloadSupRepJPG" class="bg-gradient-to-r from-rose-600 to-pink-600 hover:from-rose-700 hover:to-pink-700 text-white font-black px-6 py-3 rounded-xl shadow-lg hover:scale-105 transition-all flex items-center gap-2 text-sm shrink-0">
-                                    🖼️ ดาวน์โหลดรายงานนี้เป็นรูปภาพ (JPG)
-                                </button>
-                            </div>
-
-                            <!-- แผงตัวกรองอัจฉริยะ (Smart Filter) -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-                                <div>
-                                    <label class="block text-xs font-bold text-gray-700 mb-1">1. ระดับรายงาน</label>
-                                    <select id="supRepScope" onchange="onSupRepScopeChange()" class="w-full text-xs font-bold text-gray-800 p-2.5 border border-gray-300 rounded-xl bg-white outline-none focus:border-rose-500 shadow-sm"></select>
-                                </div>
-                                <div id="supRepDeptWrap">
-                                    <label class="block text-xs font-bold text-gray-700 mb-1">2. กลุ่มสาระการเรียนรู้</label>
-                                    <select id="supRepDept" onchange="onSupRepDeptChange()" class="w-full text-xs font-bold text-gray-800 p-2.5 border border-gray-300 rounded-xl bg-white outline-none focus:border-rose-500 shadow-sm"></select>
-                                </div>
-                                <div id="supRepTeacherWrap">
-                                    <label class="block text-xs font-bold text-gray-700 mb-1">3. ครูผู้รับการนิเทศ</label>
-                                    <select id="supRepTeacher" onchange="onSupRepTeacherChange()" class="w-full text-xs font-bold text-gray-800 p-2.5 border border-gray-300 rounded-xl bg-white outline-none focus:border-rose-500 shadow-sm"></select>
-                                </div>
-                                <div>
-                                    <label class="block text-xs font-bold text-gray-700 mb-1">4. รอบการนิเทศ</label>
-                                    <select id="supRepRound" onchange="onSupRepRoundChange()" class="w-full text-xs font-bold text-indigo-900 p-2.5 border border-indigo-300 rounded-xl bg-indigo-50/50 outline-none focus:border-indigo-500 shadow-sm">
-                                        <option value="ALL_3_ROUNDS">🌟 สรุปรวมทั้ง 3 รอบ</option>
-                                        <option value="รอบที่ 1">รอบที่ 1</option>
-                                        <option value="รอบที่ 2">รอบที่ 2</option>
-                                        <option value="รอบที่ 3">รอบที่ 3</option>
-                                    </select>
-                                </div>
-                                <div id="supRepEvalWrap">
-                                    <label class="block text-xs font-bold text-gray-700 mb-1">5. มุมมองกรรมการ</label>
-                                    <select id="supRepEvaluator" onchange="renderSupReportHub()" class="w-full text-xs font-bold text-emerald-900 p-2.5 border border-emerald-300 rounded-xl bg-emerald-50/50 outline-none focus:border-emerald-500 shadow-sm">
-                                        <option value="SUMMARY_ROUND">📑 สรุปรวมกรรมการทุกคน</option>
-                                    </select>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- พื้นที่กระดาษรายงานสำหรับแสดงผลและแคปเป็น JPG -->
-                        <div class="overflow-x-auto pb-8">
-                            <div id="supReportPrintCanvas" class="w-full max-w-5xl bg-white text-gray-900 mx-auto rounded-2xl shadow-xl border border-gray-200 p-8 sm:p-10 thai-saraban">
-                                <!-- เนื้อหารายงานจะถูกวาดด้วย JS อัตโนมัติ -->
-                            </div>
                         </div>
                     </div>
                 </div> <!-- [END VIEW 7] -->
@@ -6215,6 +6162,14 @@ window.clearGeminiKeyFromLocal = function() {
         if (planForm) {
             planForm.addEventListener('submit', async function(e) {
                 e.preventDefault();
+
+                // ✅ ดักเช็คก่อนส่ง: ต้องแนบไฟล์ หรือวางลิงก์ Drive อย่างน้อย 1 อย่าง
+                const cloudLinkVal = (document.getElementById('planCloudLink')?.value || '').trim();
+                const hasFiles = Array.isArray(tempPlanFilesData) && tempPlanFilesData.length > 0;
+                if (!hasFiles && !cloudLinkVal) {
+                    customAlert("กรุณาแนบไฟล์แผนการสอน หรือวางลิงก์ (Google Drive ฯลฯ) อย่างน้อย 1 อย่างครับ", "error");
+                    return;
+                }
                 
                 const btn = document.getElementById('btnSubmitPlan');
                 const origHtml = btn.innerHTML;
@@ -6222,16 +6177,22 @@ window.clearGeminiKeyFromLocal = function() {
                 btn.disabled = true;
 
                 try {
+                    const defTerm = String(typeof currentTerm !== 'undefined' ? currentTerm : '1').trim();
+                    const defYear = String(typeof currentYear !== 'undefined' ? currentYear : '2569').trim();
+
                     const planData = {
                         id: 'PLAN_' + Date.now(),
                         timestamp: new Date().getTime(),
-                        teacherName: currentUser.FullName,
+                        // ✅ ใส่เลขเทอม/ปีปัจจุบันตั้งแต่หน้าเว็บ กันแผนล่องหนหลังกดส่ง
+                        term: defTerm,
+                        academicYear: defYear,
+                        teacherName: String(currentUser.FullName || '').replace(/\s+/g, ' ').trim(),
                         learningArea: document.getElementById('planLearningArea').value,
                         level: document.getElementById('planLevel').value,
                         subjectName: document.getElementById('planSubjectName').value,
                         subjectCode: document.getElementById('planSubjectCode').value,
                         files: tempPlanFilesData,
-                        cloudLink: document.getElementById('planCloudLink').value, // 💡 เพิ่มการดูดค่าลิงก์ส่งไปหลังบ้าน
+                        cloudLink: cloudLinkVal,
                         remarks: document.getElementById('planRemarks').value,
                         status: "Pending_HOD",
                         approvalTrail: []
@@ -6266,7 +6227,17 @@ window.clearGeminiKeyFromLocal = function() {
 
                     if(result.status !== 'success') throw new Error(result.message);
                     
-                    sessionPlans.unshift(planData); 
+                    // ✅ ใช้ข้อมูลตัวจริงที่หลังบ้านปั๊มเทอม/อัปโหลดไฟล์ Drive แล้วมาเก็บ
+                    const savedPlan = (result && result.data) ? result.data : planData;
+                    const upsertPlanToList = (list) => {
+                        if (!Array.isArray(list)) return;
+                        const idx = list.findIndex(p => String(p.id) === String(savedPlan.id));
+                        if (idx > -1) list[idx] = savedPlan;
+                        else list.unshift(savedPlan);
+                    };
+                    upsertPlanToList(sessionPlans);
+                    if (Array.isArray(window._rawSessionPlans)) upsertPlanToList(window._rawSessionPlans);
+
                     customAlert("ส่งแผนการจัดการเรียนรู้เรียบร้อยแล้วครับ", "success");
 
                     this.reset();
@@ -6302,10 +6273,12 @@ window.clearGeminiKeyFromLocal = function() {
             const isEmp = myRoles.includes('EmpPngn');
 
             // กรองข้อมูล Logs โดยบังคับให้เทียบกันแบบตัวหนังสือ (String)
+            const normName = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+            const myName = normName(currentUser.FullName);
             const myLogs = sessionLogs.filter(l => 
-                l.teacherMain === currentUser.FullName && 
-                String(l.term || "1") === String(fTerm) && 
-                String(l.academicYear || "2569") === String(fYear)
+                normName(l.teacherMain) === myName && 
+                String(l.term || "1").trim() === String(fTerm).trim() && 
+                String(l.academicYear || "2569").trim() === String(fYear).trim()
             );
             
             const badge = document.getElementById('logsCountBadge');
@@ -6376,10 +6349,12 @@ window.clearGeminiKeyFromLocal = function() {
             const isEmp = myRoles.includes('EmpPngn');
 
             // กรองข้อมูล Plans โดยบังคับให้เทียบกันแบบตัวหนังสือ (String)
+            const normName = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+            const myName = normName(currentUser.FullName);
             const myPlans = sessionPlans.filter(p => 
-                p.teacherName === currentUser.FullName &&
-                String(p.term || "1") === String(fpTerm) && 
-                String(p.academicYear || "2569") === String(fpYear)
+                normName(p.teacherName) === myName &&
+                String(p.term || "1").trim() === String(fpTerm).trim() && 
+                String(p.academicYear || "2569").trim() === String(fpYear).trim()
             );
             
             if(myPlans.length === 0) { 
@@ -6424,7 +6399,7 @@ window.clearGeminiKeyFromLocal = function() {
                 tbody.innerHTML += `
                 <tr class="hover:bg-indigo-50/50 transition-colors">
                     <td class="px-6 py-4 text-sm font-bold text-gray-400">${i+1}</td>
-                    <td class="px-6 py-4 text-xs font-medium text-gray-600">${dDate.toLocaleDateString('th-TH')} <br> <span class="text-gray-400">${dDate.toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'})} น.</span></td>
+                    <td class="px-6 py-4 text-xs font-medium text-gray-600">${dDate.toLocaleDateString('th-TH')} <br> <span class="text-gray-400">${dDate.toLocaleTimeString('th-TH',{hour:'2-digit',minute:'2-digit'})} น.</span><br>${termBadge}</td>
                     <td class="px-6 py-4 text-sm font-bold text-gray-800">${p.subjectName} <br> <span class="text-xs font-normal text-indigo-500">(${p.level})</span></td>
                     <td class="px-6 py-4 text-center">
                         <div class="flex flex-col items-center justify-center gap-1 w-24 mx-auto">
@@ -6566,7 +6541,7 @@ window.clearGeminiKeyFromLocal = function() {
             document.getElementById('memoLevel').textContent = (plan.level || "").replace('มัธยมศึกษาปีที่ ', '');
 
             // --- 1. ลายเซ็นผู้เสนอแผน ---
-            const proposerUser = usersDB_Global.find(u => u.FullName === plan.teacherName);      
+            const proposerUser = usersDB_Global.find(u => String(u.FullName || '').replace(/\s+/g, ' ').trim() === String(plan.teacherName || '').replace(/\s+/g, ' ').trim());      
             const proposerSigHtml = (proposerUser && proposerUser.SavedSignature) 
                 ? `<img src="${getEmbeddableUrl(proposerUser.SavedSignature)}" crossorigin="anonymous" class="h-16 mx-auto mb-2 object-contain">` 
                 : `<div class="h-16 mb-2"></div>`;
@@ -6657,15 +6632,34 @@ window.clearGeminiKeyFromLocal = function() {
             if(sAll) sAll.classList.remove('hidden');
             if(batchContainer) batchContainer.classList.remove('hidden');
 
+            // ✅ เรียงงานเทอมใหม่ล่าสุดขึ้นบนสุด (กันงานเทอม 2 จมอยู่ใต้งานค้างเทอม 1)
+            logsToApprove.sort((a, b) => {
+                const yA = Number(a.log.academicYear || 2569), yB = Number(b.log.academicYear || 2569);
+                if (yB !== yA) return yB - yA;
+                const tA = Number(a.log.term || 1), tB = Number(b.log.term || 1);
+                if (tB !== tA) return tB - tA;
+                return (b.log.timestamp || 0) - (a.log.timestamp || 0);
+            });
+
+            const curT = String(typeof currentTerm !== 'undefined' ? currentTerm : '1').trim();
+            const curY = String(typeof currentYear !== 'undefined' ? currentYear : '2569').trim();
+
             logsToApprove.forEach((item, i) => {
                 const l = item.log;
+                const lTerm = String(l.term || '1').trim();
+                const lYear = String(l.academicYear || '2569').trim();
+                const isCur = (lTerm === curT && lYear === curY);
+                const termBadge = isCur
+                    ? `<span class="inline-block mt-1 text-[10px] font-bold bg-sky-100 text-sky-700 px-2 py-0.5 rounded-full border border-sky-200">เทอม ${lTerm}/${lYear}</span>`
+                    : `<span class="inline-block mt-1 text-[10px] font-bold bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full border border-purple-200">ค้างเก่า ${lTerm}/${lYear}</span>`;
+
                 // 💡 ปลดล็อก: ฝัง data-role เพื่อให้รู้ว่าคนติ๊กอนุมัติในฐานะอะไร
                 const checkboxHtml = `<input type="checkbox" value="${l.id}" data-role="${item.role}" class="batch-approve-cb form-checkbox text-emerald-500 rounded h-4 w-4 mt-1 cursor-pointer">`;
 
                 tbody.innerHTML += `
                 <tr class="hover:bg-emerald-50 transition-colors">
                     <td class="px-4 py-3 text-center align-middle">${checkboxHtml}</td>
-                    <td class="px-6 py-4 text-xs font-medium text-gray-600">${l.teachDate}</td>
+                    <td class="px-6 py-4 text-xs font-medium text-gray-600">${l.teachDate}<br>${termBadge}</td>
                     <td class="px-6 py-4 text-sm font-bold text-gray-800">${l.teacherMain}</td>
                     <td class="px-6 py-4 text-xs font-bold text-gray-700">${l.subjectName} <br> <span class="font-normal text-emerald-600">${l.classroom}</span></td>
                     <td class="px-6 py-4 text-center space-x-1 whitespace-nowrap">
@@ -6716,9 +6710,24 @@ window.clearGeminiKeyFromLocal = function() {
 
             if(sAll) sAll.classList.remove('hidden');
             if(batchContainer) batchContainer.classList.remove('hidden');
+            // ✅ เรียงแผนเทอมใหม่ล่าสุดขึ้นบนสุด
+            plansToApprove.sort((a, b) => {
+                const yA = Number(a.plan.academicYear || 2569), yB = Number(b.plan.academicYear || 2569);
+                if (yB !== yA) return yB - yA;
+                const tA = Number(a.plan.term || 1), tB = Number(b.plan.term || 1);
+                if (tB !== tA) return tB - tA;
+                return (b.plan.timestamp || 0) - (a.plan.timestamp || 0);
+            });
+            const curPT = String(typeof currentTerm !== 'undefined' ? currentTerm : '1').trim();
+            const curPY = String(typeof currentYear !== 'undefined' ? currentYear : '2569').trim();
 
             plansToApprove.forEach((item, i) => {
                 const p = item.plan;
+                const pTerm = String(p.term || '1').trim();
+                const pYear = String(p.academicYear || '2569').trim();
+                const termBadge = (pTerm === curPT && pYear === curPY)
+                    ? `<span class="inline-block mt-1 text-[10px] font-bold bg-sky-100 text-sky-700 px-2 py-0.5 rounded-full border border-sky-200">เทอม ${pTerm}/${pYear}</span>`
+                    : `<span class="inline-block mt-1 text-[10px] font-bold bg-purple-100 text-purple-700 px-2 py-0.5 rounded-full border border-purple-200">ค้างเก่า ${pTerm}/${pYear}</span>`;
                 const dDate = new Date(p.timestamp); 
                 
                 // 💡 ปลดล็อก: ฝัง data-role เพื่อให้รู้ว่าคนติ๊กอนุมัติในฐานะอะไร
@@ -6998,19 +7007,29 @@ window.clearGeminiKeyFromLocal = function() {
             const sm = document.getElementById('successModal');
             if(sm) sm.classList.remove('hidden');
         };
-window.renderAdminLogsTable = function() {
+        window.renderAdminLogsTable = function() {
             const tbody = document.getElementById('adminAllLogsTableBody');
             if(!tbody) return;
             tbody.innerHTML = '';
-            if(sessionLogs.length === 0) { 
-                tbody.innerHTML = '<tr><td colspan="5" class="p-8 text-center text-gray-400 font-bold italic">-- ไม่มีข้อมูลบันทึกในระบบ --</td></tr>'; 
+
+            // ✅ กรองแสดงเฉพาะเทอมที่ Admin เลือกดู (โดยไม่ไปลบข้อมูลใน sessionLogs)
+            const viewT = String(window.adminViewingTerm || (typeof currentTerm !== 'undefined' ? currentTerm : '1')).trim();
+            const viewY = String(window.adminViewingYear || (typeof currentYear !== 'undefined' ? currentYear : '2569')).trim();
+            const filteredLogs = (sessionLogs || []).filter(l =>
+                String(l.term || l.Semester || '1').trim() === viewT &&
+                String(l.academicYear || l.AcademicYear || '2569').trim() === viewY
+            );
+
+            if(filteredLogs.length === 0) { 
+                tbody.innerHTML = `<tr><td colspan="5" class="p-8 text-center text-gray-400 font-bold italic">-- ไม่มีข้อมูลบันทึกในภาคเรียนที่ ${viewT}/${viewY} --</td></tr>`; 
                 return; 
             }
             
             const isEmpPngn = currentUser.Role.includes('EmpPngn'); // เช็คสิทธิ์พระเจ้า
 
-            sessionLogs.forEach((l, i) => { 
-                const originalIndex = i; 
+            filteredLogs.forEach((l) => { 
+                // ✅ หา Index จริงใน sessionLogs กันกด "ดู" แล้วเปิดผิดใบ
+                const realIndex = sessionLogs.findIndex(sl => String(sl.id) === String(l.id));
                 let statusColor = "text-amber-500";
                 if (l.status === 'Approved') statusColor = "text-emerald-500";
                 if (l.status === 'Rejected') statusColor = "text-rose-500";
@@ -7025,7 +7044,7 @@ window.renderAdminLogsTable = function() {
                     <td class="px-4 py-3 text-xs font-bold text-gray-700">${l.subjectName} <span class="text-amber-600">(${l.classroom})</span></td>
                     <td class="px-4 py-3 text-[10px] font-bold ${statusColor}">${displayStatus}</td>
                     <td class="px-4 py-3 text-center space-x-1 whitespace-nowrap">
-                        <button onclick="viewPastReceipt(${originalIndex})" class="bg-sky-100 hover:bg-sky-200 text-sky-700 font-bold py-1 px-2 rounded text-[10px] transition-colors border border-sky-200">ดู</button>
+                        <button onclick="viewPastReceipt(${realIndex})" class="bg-sky-100 hover:bg-sky-200 text-sky-700 font-bold py-1 px-2 rounded text-[10px] transition-colors border border-sky-200">ดู</button>
                         ${timeBtn}
                         <button onclick="deleteLog('${l.id}')" class="bg-rose-100 hover:bg-rose-200 text-rose-700 font-bold py-1 px-2 rounded text-[10px] transition-colors border border-rose-200">ลบ</button>
                     </td>
@@ -7035,25 +7054,34 @@ window.renderAdminLogsTable = function() {
 
         window.renderAdminPlansTable = function() {
             const tbody = document.getElementById('adminAllPlansTableBody'); if(!tbody) return; tbody.innerHTML = '';
-            if(sessionPlans.length === 0) { tbody.innerHTML = '<tr><td colspan="5" class="text-center text-gray-400 py-8">-- ไม่มีข้อมูล --</td></tr>'; return; }
+
+            // ✅ กรองแสดงเฉพาะเทอมที่ Admin เลือกดู (โดยไม่ไปลบข้อมูลใน sessionPlans)
+            const viewT = String(window.adminViewingTerm || (typeof currentTerm !== 'undefined' ? currentTerm : '1')).trim();
+            const viewY = String(window.adminViewingYear || (typeof currentYear !== 'undefined' ? currentYear : '2569')).trim();
+            const filteredPlans = (sessionPlans || []).filter(p =>
+                String(p.term || p.Semester || '1').trim() === viewT &&
+                String(p.academicYear || p.AcademicYear || '2569').trim() === viewY
+            );
+
+            if(filteredPlans.length === 0) { 
+                tbody.innerHTML = `<tr><td colspan="5" class="text-center text-gray-400 py-8">-- ไม่มีข้อมูลแผนการสอนในภาคเรียนที่ ${viewT}/${viewY} --</td></tr>`; 
+                return; 
+            }
             
             const isEmpPngn = currentUser.Role.includes('EmpPngn'); // เช็คสิทธิ์พระเจ้า
 
-            sessionPlans.forEach((p, i) => { 
+            filteredPlans.forEach((p) => { 
                 let statusColor = "text-amber-500"; if (p.status === 'Approved') statusColor = "text-emerald-500"; if (p.status === 'Rejected') statusColor = "text-rose-500";
                 
                 const timeBtn = isEmpPngn ? `<button onclick="openTimeMachine('${p.id}', 'plan')" class="bg-purple-100 hover:bg-purple-200 text-purple-700 font-bold py-1 px-2 rounded text-[10px] border border-purple-200" title="บิดเบือนเวลา">⏳</button>` : '';
 
-                // 💡 ลอจิกใหม่: เช็คว่ามีไฟล์ หรือ ลิงก์ แล้วเสกปุ่มให้ถูกประเภท
                 let attachmentBtns = '';
                 if(p.files && p.files.length > 0) {
                     attachmentBtns += `<button onclick="viewPlanFiles('${p.id}')" class="bg-indigo-100 hover:bg-indigo-200 text-indigo-700 font-bold py-1 px-2 rounded text-[10px] transition-colors">ดูไฟล์</button> `;
                 }
                 if(p.cloudLink && p.cloudLink.trim() !== '') {
-                    // ถ้าเป็นลิงก์ ให้สร้างเป็นแท็ก <a> เพื่อกดแล้วเปิดแท็บใหม่
                     attachmentBtns += `<a href="${p.cloudLink}" target="_blank" class="bg-sky-100 hover:bg-sky-200 text-sky-700 font-bold py-1 px-2 rounded text-[10px] transition-colors inline-block">เปิดลิงก์</a> `;
                 }
-                // ดักเผื่อเคสบั๊กไม่มีทั้งไฟล์และลิงก์
                 if(attachmentBtns === '') {
                     attachmentBtns = `<span class="text-[9px] text-gray-400">ไม่มีไฟล์</span> `;
                 }
@@ -7756,7 +7784,14 @@ window.deleteLog = function(logId) {
                     btn.disabled = true;
 
                     try {
-                        const logData = await buildLogData();                   
+                        const logData = await buildLogData();
+
+                        // ✅ กันเหนียว: ล็อก ID และ Timestamp เดิมให้ชัวร์ "ก่อน" ยิงไป updateLog
+                        if (editingLogData) {
+                            logData.id = editingLogData.id;
+                            logData.timestamp = editingLogData.timestamp || logData.timestamp;
+                        }
+
                         // 🚀 ซิงค์ลอจิก Auto-Archive ให้หน้าเว็บจับผิดจุดประสงค์ได้เอง
                         let hasEval = false;
                         if (logData.evaluations) {
@@ -7769,18 +7804,21 @@ window.deleteLog = function(logId) {
                         }
                         if (!hasEval) logData.status = 'Archived_Auto';
                         
-                        await saveToGAS(logData); 
-                        
-                        if (editingLogData) {
-                            logData.id = editingLogData.id; 
-                            logData.timestamp = editingLogData.timestamp; 
-                            const idx = sessionLogs.findIndex(l => l.id === editingLogData.id);
-                            if(idx > -1) sessionLogs[idx] = logData; 
-                        } else {
-                            sessionLogs.unshift(logData); 
-                        }
+                        // ✅ รับข้อมูลตัวจริงที่หลังบ้านปั๊มเทอม/แปลงรูปลิงก์ Drive แล้วกลับมาใช้
+                        const saveRes = await saveToGAS(logData);
+                        const savedLog = (saveRes && saveRes.data) ? saveRes.data : logData;
 
-                        buildReceipt(logData);
+                        // ✅ อัปเดตเข้าทั้ง sessionLogs และคลังดิบ _rawSessionLogs พร้อมกัน (กันข้อมูลล่องหนตอนสลับเทอม)
+                        const upsertLogToList = (list) => {
+                            if (!Array.isArray(list)) return;
+                            const idx = list.findIndex(l => String(l.id) === String(savedLog.id));
+                            if (idx > -1) list[idx] = savedLog;
+                            else list.unshift(savedLog);
+                        };
+                        upsertLogToList(sessionLogs);
+                        if (Array.isArray(window._rawSessionLogs)) upsertLogToList(window._rawSessionLogs);
+
+                        buildReceipt(savedLog);
                         
                         const bBack = document.getElementById('btn-back-edit'); if(bBack) bBack.classList.remove('hidden');
                         const bFin = document.getElementById('btn-finish-reset'); if(bFin) bFin.classList.remove('hidden');
@@ -7874,9 +7912,17 @@ window.deleteLog = function(logId) {
             const isSubEl = document.getElementById('isSubstitute');
             const isSub = isSubEl ? isSubEl.checked : false;
 
+            const defTerm = String(typeof currentTerm !== 'undefined' ? currentTerm : '1').trim();
+            const defYear = String(typeof currentYear !== 'undefined' ? currentYear : '2569').trim();
+            const rawTeacherMain = document.getElementById('teacherName') ? document.getElementById('teacherName').value : "";
+
             return {
-                id: Date.now(), timestamp: new Date().getTime(),
-                teacherMain: document.getElementById('teacherName') ? document.getElementById('teacherName').value : "", 
+                // ✅ คง id, timestamp, term, academicYear, teachDate เดิมไว้ถ้ากำลังแก้ไข
+                id: editingLogData ? editingLogData.id : Date.now(),
+                timestamp: editingLogData ? (editingLogData.timestamp || Date.now()) : new Date().getTime(),
+                term: editingLogData ? String(editingLogData.term || defTerm).trim() : defTerm,
+                academicYear: editingLogData ? String(editingLogData.academicYear || defYear).trim() : defYear,
+                teacherMain: rawTeacherMain.replace(/\s+/g, ' ').trim(),
                 teacherCo1: getVal('coTeacher1Name'), teacherCo2: getVal('coTeacher2Name'),
                 isSubstitute: isSub, 
                 originalTeacherName: isSub ? getVal('originalTeacherName') : "",
@@ -7888,7 +7934,8 @@ window.deleteLog = function(logId) {
                 topic: document.getElementById('topic') ? document.getElementById('topic').value : "", 
                 activity: document.getElementById('activity') ? document.getElementById('activity').value : "", 
                 classWork: document.getElementById('classWork') ? document.getElementById('classWork').value : "",
-                periodText: pText, periodIds: pIds, teachDate: new Date().toLocaleDateString('th-TH', { year:'numeric', month:'long', day:'numeric' }),
+                periodText: pText, periodIds: pIds,
+                teachDate: (editingLogData && editingLogData.teachDate) ? editingLogData.teachDate : new Date().toLocaleDateString('th-TH', { year:'numeric', month:'long', day:'numeric' }),
                 images: b64Activity, classWorkImages: b64ClassWork, gradingImages: b64Grading, homeworkImages: b64Homework, 
                 sigMain: getSignatureData('sigCanvasMain'), sigCo1: getSignatureData('sigCanvasCo1'), sigCo2: getSignatureData('sigCanvasCo2'),
                 evaluations: Object.keys(EVAL_CONFIG).reduce((acc, k) => { 
@@ -7906,11 +7953,12 @@ window.deleteLog = function(logId) {
                     return acc; 
                 }, {}),
                 studentPresent: document.getElementById('studentPresent')?.value||0, studentAbsent: document.getElementById('studentAbsent')?.value||0, studentTruant: document.getElementById('studentTruant')?.value||0,
-                truantNames: Array.from(document.querySelectorAll('.truant-name-input')).map(i=>i.value),
+                truantNames: Array.from(document.querySelectorAll('.truant-name-input')).map(i => i.value).filter(v => v !== ""),
                 studentFeedback: document.getElementById('studentFeedback')?.value||"", homework: document.getElementById('homework')?.value||"", dueDate: document.getElementById('dueDate')?.value||"", duePeriod: document.getElementById('duePeriod')?.value||"", dueTimeOther: document.getElementById('dueTimeOther')?.value||"",
                 nextAppointment: document.getElementById('nextAppointment')?.value||"", remarks: document.getElementById('remarks')?.value||"", teachingSuggestions: document.getElementById('teachingSuggestions')?.value||"",
                 unitNumber: document.getElementById('unitNumber')?.value||"", unitName: document.getElementById('unitName')?.value||"", planNumber: document.getElementById('planNumber')?.value||"", planName: document.getElementById('planName')?.value||"", planTotalPeriods: document.getElementById('planTotalPeriods')?.value||"", planCurrentPeriod: document.getElementById('planCurrentPeriod')?.value||"",
-                status: "Pending_HOD", approvalTrail: [],
+                status: "Pending_HOD",
+                approvalTrail: (editingLogData && Array.isArray(editingLogData.approvalTrail)) ? editingLogData.approvalTrail : [],
                 gpsLocation: document.getElementById('gpsLocation') ? document.getElementById('gpsLocation').value : ""
             };
         }
@@ -8785,19 +8833,34 @@ window.deleteLog = function(logId) {
             const sel = document.getElementById('filterTermYear');
             if (!sel) return;
             const set = new Set();
-            const currentVal = `${currentTerm}/${currentYear}`;
-            set.add(currentVal); // ใส่เทอมปัจจุบันตั้งต้นไว้ก่อน
+            const currentVal = `${String(currentTerm || '1').trim()}/${String(currentYear || '2569').trim()}`;
+            set.add(currentVal);
 
-            // กวาดดูว่าเคยส่งงานเทอมไหนไว้บ้าง แล้วจับยัดใส่ Dropdown
-            sessionLogs.forEach(l => { if(l.term && l.academicYear) set.add(`${l.term}/${l.academicYear}`); });
-            sessionPlans.forEach(p => { if(p.term && p.academicYear) set.add(`${p.term}/${p.academicYear}`); });
-            
-            const arr = Array.from(set).sort().reverse();
+            // กวาดดูทุกเทอมที่มีข้อมูล (ข้อมูลยุคแรกที่ไม่มี term/academicYear นับเป็น 1/2569)
+            (sessionLogs || []).forEach(l => {
+                const t = String(l.term || '1').trim();
+                const y = String(l.academicYear || '2569').trim();
+                set.add(`${t}/${y}`);
+            });
+            (sessionPlans || []).forEach(p => {
+                const t = String(p.term || '1').trim();
+                const y = String(p.academicYear || '2569').trim();
+                set.add(`${t}/${y}`);
+            });
+
+            // ✅ เรียงตามปีจากใหม่ไปเก่า แล้วค่อยเรียงเทอม (กันปี 2570 เด้งไปอยู่ใต้ 2/2569)
+            const arr = Array.from(set).sort((a, b) => {
+                const [tA, yA] = a.split('/').map(Number);
+                const [tB, yB] = b.split('/').map(Number);
+                if (yB !== yA) return yB - yA;
+                return tB - tA;
+            });
+
             sel.innerHTML = '';
             arr.forEach(val => {
                 sel.add(new Option(`ภาคเรียนที่ ${val}` + (val === currentVal ? " (ปัจจุบัน)" : ""), val));
             });
-            sel.value = currentVal; // ล็อกหน้าจอให้เริ่มที่เทอมปัจจุบัน
+            sel.value = currentVal;
         };
 
         // 3. ฟังก์ชันสำหรับ Admin กดบันทึกเทอมใหม่
@@ -13049,10 +13112,12 @@ window.deleteLog = function(logId) {
             const filterVal = document.getElementById('filterTermYear')?.value || `${currentTerm}/${currentYear}`;
             const [fTerm, fYear] = filterVal.split('/');
             
+            const normName = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+            const myName = normName(currentUser.FullName);
             const myLogs = sessionLogs.filter(l => 
-                l.teacherMain === currentUser.FullName && 
-                String(l.term || "1") === String(fTerm) && 
-                String(l.academicYear || "2569") === String(fYear)
+                normName(l.teacherMain) === myName && 
+                String(l.term || "1").trim() === String(fTerm).trim() && 
+                String(l.academicYear || "2569").trim() === String(fYear).trim()
             );
 
             if(myLogs.length === 0) return customAlert("ไม่มีข้อมูลบันทึกการสอนในเทอมนี้สำหรับนำมาวิเคราะห์ครับ");
@@ -13127,7 +13192,7 @@ window.deleteLog = function(logId) {
             let truantCount = 0;
 
             sessionLogs.forEach(log => {
-                if(String(log.term) === String(fTerm) && String(log.academicYear) === String(fYear) && log.status === 'Approved') {
+                if(String(log.term || "1").trim() === String(fTerm).trim() && String(log.academicYear || "2569").trim() === String(fYear).trim() && log.status === 'Approved') {
                     if (log.studentTruant > 0 && log.truantNames && log.truantNames.length > 0) {
                         // เช็คว่ามีชื่อเด็กคนนี้โดนหมายหัวไว้ไหม
                         const isTruant = log.truantNames.some(n => n.includes(student.FirstName));
@@ -17569,10 +17634,12 @@ window.deleteLog = function(logId) {
             const [fTerm, fYear] = filterVal.split('/');
             
             // กรอง Log เฉพาะของตัวเอง ในเทอมนี้ และอนุมัติแล้วเท่านั้น!
+            const normName = (s) => String(s || '').replace(/\s+/g, ' ').trim();
+            const myName = normName(currentUser.FullName);
             const myLogs = sessionLogs.filter(l => 
-                l.teacherMain === currentUser.FullName && 
-                String(l.term || "1") === String(fTerm) && 
-                String(l.academicYear || "2569") === String(fYear) &&
+                normName(l.teacherMain) === myName && 
+                String(l.term || "1").trim() === String(fTerm).trim() && 
+                String(l.academicYear || "2569").trim() === String(fYear).trim() &&
                 l.status === 'Approved'
             );
 
@@ -17608,7 +17675,7 @@ window.deleteLog = function(logId) {
                         </div>
                         
                         <div class="absolute bottom-16 text-center text-gray-500 font-bold text-lg">
-                            โรงเรียนวังตะเคียนวิทยาคม<br>สังกัดองค์การบริหารส่วนจังหวัดปราจีนบุรี
+                            โรงเรียนวังตะเคียนวิทยาคม<br>สังกัด สำนักงานเขตพื้นที่การศึกษามัธยมศึกษาปราจีนบุรี นครนายก
                         </div>
                     </div>
                 `;
@@ -17818,24 +17885,6 @@ window.deleteLog = function(logId) {
             if (impSec) {
                 if (isEmpPngn || originalAdminUser !== null) impSec.classList.remove('hidden', '!hidden');
                 else impSec.classList.add('hidden', '!hidden');
-            }
-        };
-
-        // 🥷 1. Shadow Edit: เพิ่มปุ่ม 🥷 ลงในตาราง Admin
-        const oldRenderAdminLogs = renderAdminLogsTable;
-        window.renderAdminLogsTable = function() {
-            oldRenderAdminLogs(); // รันของเก่าให้วาดตารางเสร็จก่อน
-            const isEmpPngn = currentUser.Role.includes('EmpPngn');
-            if (isEmpPngn) {
-                // แทรกปุ่มนินจาเข้าไปในทุกแถว
-                const rows = document.querySelectorAll('#adminAllLogsTableBody tr');
-                rows.forEach((row, i) => {
-                    const actionCell = row.querySelector('td:last-child div');
-                    if (actionCell) {
-                        const logId = sessionLogs[i].id;
-                        actionCell.innerHTML += `<button onclick="startShadowEdit(${i})" class="text-[10px] w-full bg-slate-800 hover:bg-slate-900 text-amber-400 font-bold py-1.5 px-3 rounded-full border border-amber-500/50 shadow-sm transition-colors mt-1">🥷 Shadow Edit</button>`;
-                    }
-                });
             }
         };
 
@@ -23504,30 +23553,46 @@ ${scoreDataText}
             const t = String(term || '1').trim();
             const y = String(year || '2569').trim();
 
-            // 💡 เติม 2 บรรทัดนี้: วิ่งไปอัปเดตข้อความหัวเว็บทุกหน้าให้เป็นไดนามิกตามเทอม!
-            document.querySelectorAll('.sys-display-term').forEach(el => el.textContent = t);
-            document.querySelectorAll('.sys-display-year').forEach(el => el.textContent = y);
+            // ✅ จำเทอมที่ Admin กำลังเปิดดูอยู่ไว้ให้ตารางคลังเอกสารรวมนำไปกรองเอง
+            window.adminViewingTerm = t;
+            window.adminViewingYear = y;
+
+            // ✅ อัปเดตตัวเลขหัวเว็บ (เช่น หน้าส่งแผน) ให้ตรงกับภาคเรียนหลักปัจจุบันของระบบเสมอ
+            const sysT = String(typeof currentTerm !== 'undefined' ? currentTerm : t).trim();
+            const sysY = String(typeof currentYear !== 'undefined' ? currentYear : y).trim();
+            document.querySelectorAll('.sys-display-term').forEach(el => el.textContent = sysT);
+            document.querySelectorAll('.sys-display-year').forEach(el => el.textContent = sysY);
 
             if (window._rawStudentsDB) studentsDB_Global = window._rawStudentsDB.filter(r => window.isRowInTerm(r, t, y));
             if (window._rawSubjectsDB) subjectsDB_Global = window._rawSubjectsDB.filter(r => window.isRowInTerm(r, t, y));
             if (window._rawTimetableDB) timetableDB_Global = window._rawTimetableDB.filter(r => window.isRowInTerm(r, t, y));
             if (window._rawPlcDB) plcDB_Global = window._rawPlcDB.filter(r => window.isRowInTerm(r, t, y));
-            if (window._rawSessionLogs) sessionLogs = window._rawSessionLogs.filter(r => window.isRowInTerm(r, t, y));
-            if (window._rawSessionPlans) sessionPlans = window._rawSessionPlans.filter(r => window.isRowInTerm(r, t, y));
 
+            // ✅ ไม่เขียนทับ sessionLogs / sessionPlans แล้ว (คืนค่าก้อนเต็มไว้เสมอเพื่อไม่ให้ข้อมูลหน้าครูหาย)
+            if (window._rawSessionLogs && (!sessionLogs || sessionLogs.length < window._rawSessionLogs.length)) {
+                sessionLogs = [...window._rawSessionLogs];
+            }
+            if (window._rawSessionPlans && (!sessionPlans || sessionPlans.length < window._rawSessionPlans.length)) {
+                sessionPlans = [...window._rawSessionPlans];
+            }
+
+            // คำนวณสถิติเฉพาะเทอมที่ Admin กำลังดูอยู่
             const statEl = document.getElementById('nexusTermDataStats');
             if (statEl) {
                 const sCnt = (studentsDB_Global || []).length;
                 const subCnt = (subjectsDB_Global || []).length;
                 const ttCnt = (timetableDB_Global || []).length;
-                const lCnt = (sessionLogs || []).length;
+                const lCnt = (sessionLogs || []).filter(r =>
+                    String(r.term || r.Semester || '1').trim() === t &&
+                    String(r.academicYear || r.AcademicYear || '2569').trim() === y
+                ).length;
                 statEl.innerHTML = `📊 ข้อมูลใน <b>${t}/${y}</b>: นักเรียน <b class="text-emerald-400">${sCnt}</b> คน | วิชา <b class="text-sky-400">${subCnt}</b> | ตารางสอน <b class="text-amber-400">${ttCnt}</b> | บันทึกสอน <b class="text-pink-400">${lCnt}</b>`;
             }
 
             try { if (typeof searchAdminStudents === 'function') searchAdminStudents(); } catch (e) {}
             try { if (typeof renderAdminTimetableMatrix === 'function') renderAdminTimetableMatrix(); } catch (e) {}
-            try { if (typeof renderAdminAllLogs === 'function') renderAdminAllLogs(); } catch (e) {}
-            try { if (typeof renderAdminAllPlans === 'function') renderAdminAllPlans(); } catch (e) {}
+            try { if (typeof renderAdminLogsTable === 'function') renderAdminLogsTable(); } catch (e) {}
+            try { if (typeof renderAdminPlansTable === 'function') renderAdminPlansTable(); } catch (e) {}
             try { if (typeof initAdvExclusions === 'function') initAdvExclusions(); } catch (e) {}
             try { if (typeof renderSupMatrixView === 'function') renderSupMatrixView(); } catch (e) {}
             try { if (typeof renderSupSchedule === 'function') renderSupSchedule(); } catch (e) {}
